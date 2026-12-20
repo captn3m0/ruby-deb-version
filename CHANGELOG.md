@@ -1,8 +1,9 @@
-## [1.0.4] - 2026-11-24
+## [1.0.4] - 2026-12-20
 - `DebVersion.new` now validates its input and raises `DebVersion::Error`. See #1.
 - Versions that were previously accepted but are invalid, such as RPM-style `6.0-4.el6.x86_64`, now raise.
 - Ports a few more tests from [go-deb-version](https://github.com/knqyf263/go-deb-version/blob/master/version_test.go)
-- CI: tests on Ruby 4.0, rubocop runs once, and actions are pinned with tighter permissions.
+- Adds Ruby 4.0
+- CI: rubocop runs once, and actions are pinned with tighter permissions.
 
 ## [1.0.3] - 2025-08-25
 - Drops Ruby 3.0
